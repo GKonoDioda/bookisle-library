@@ -1,0 +1,196 @@
+/* BOOKISLE dark-mode contrast and visual harmony patch (reader, admin, profile) */
+body.dark{
+  --bg:#111b16;--panel:#202e25;--ink:#f0f4ec;--muted:#bdcbbd;--line:#3d5143;
+  --teal:#8bd2bd;--teal-soft:#29483b;--blue:#a9c2ff;--blue-soft:#2b3d59;
+  --orange:#f1c58d;--orange-soft:#4a3927;--red:#ffaaa9;--red-soft:#4b2d30;
+  color:#f0f4ec!important;
+}
+body.dark .main,body.dark main,body.dark .content,body.dark .workspace,body.dark .shell{color:#f0f4ec!important}
+body.dark .topbar,body.dark header.topbar{background:rgba(25,39,30,.94)!important;border-color:#3b5041!important;color:#edf4e9!important}
+body.dark .topbar *,body.dark header.topbar *{color:inherit}
+body.dark .panel,body.dark .card,body.dark .stat-card,body.dark .home-card,body.dark .feature-tile,
+body.dark .profile-card,body.dark .form-card,body.dark .section,body.dark .table-panel,
+body.dark .modal,body.dark .modal-content,body.dark .popover,body.dark .dropdown-menu,
+body.dark .quick-action,body.dark .popular-book,body.dark .category-shortcut{
+  background:#202f26!important;color:#edf4e9!important;border-color:#405647!important;box-shadow:0 10px 28px rgba(0,0,0,.16)!important
+}
+body.dark h1,body.dark h2,body.dark h3,body.dark h4,body.dark h5,body.dark .greeting,
+body.dark .page-heading,body.dark .panel-title,body.dark .home-card-head h3,body.dark .book-title,
+body.dark .feature-text strong,body.dark .popular-book strong,body.dark .profile-name,
+body.dark .stat-value,body.dark .welcome,body.dark label,body.dark th,body.dark td strong{
+  color:#f3f6ef!important
+}
+body.dark p,body.dark small,body.dark .crumb,body.dark .greeting-sub,body.dark .panel-sub,
+body.dark .stat-label,body.dark .stat-foot,body.dark .book-author,body.dark .feature-text small,
+body.dark .home-card-head p,body.dark .popular-book small,body.dark .reader-email,
+body.dark .description,body.dark .help-text,body.dark .caption,body.dark .muted{
+  color:#bdcbbd!important
+}
+body.dark a{color:#a8dec8!important}
+body.dark .sidebar{background:linear-gradient(165deg,#12251b 0%,#1b3325 68%,#213b2c 100%)!important;color:#e2ebe0!important;border-color:#3d5143!important}
+body.dark .nav-btn,body.dark .nav-item,body.dark .menu-item{color:#c8d7c9!important}
+body.dark .nav-btn.active,body.dark .nav-item.active,body.dark .menu-item.active{background:linear-gradient(110deg,#426e50,#315c42)!important;color:#fff!important}
+body.dark input,body.dark select,body.dark textarea,body.dark .filter-input input,
+body.dark .filter-select,body.dark .period-select,body.dark .search-global input,
+body.dark .home-search,body.dark .home-search input,body.dark .field input{
+  background:#17251c!important;color:#f1f5ed!important;border-color:#4a6250!important;caret-color:#a9e2c8!important
+}
+body.dark input::placeholder,body.dark textarea::placeholder,body.dark .home-search input::placeholder{color:#a0b1a1!important;opacity:1!important}
+body.dark .home-search{background:#17251c!important;border-color:#536d58!important}
+body.dark .home-search button,body.dark .primary-btn,body.dark .btn-primary,body.dark .primary,
+body.dark button.primary{background:linear-gradient(110deg,#54805a,#356447)!important;color:#fff!important;border-color:#66886a!important}
+body.dark .secondary-btn,body.dark .icon-btn,body.dark .btn,body.dark button.secondary,
+body.dark .ghost-btn,body.dark .table-action{background:#2b4032!important;color:#e4eee2!important;border-color:#4a6250!important}
+body.dark .secondary-btn:hover,body.dark .icon-btn:hover,body.dark .btn:hover{background:#36513d!important}
+body.dark table{color:#edf4e9!important;background:transparent!important}
+body.dark thead th,body.dark th{background:#2a4031!important;color:#dce9d9!important;border-color:#405647!important}
+body.dark tbody td,body.dark td{color:#d2ded1!important;border-color:#394d3e!important}
+body.dark tbody tr:hover,body.dark tbody tr:hover td{background:#293d30!important}
+body.dark .hero,body.dark .template-banner,body.dark .welcome-panel,body.dark .search-hero{
+  background:linear-gradient(115deg,#213c2b 0%,#254535 56%,#203d40 100%)!important;color:#f4f6ef!important;border-color:#415b47!important
+}
+body.dark .hero *,body.dark .template-banner *,body.dark .welcome-panel *,body.dark .search-hero *{color:inherit}
+body.dark .catalogue-spotlight{background:linear-gradient(110deg,#263c2d 0%,#263d34 58%,#243e40 100%)!important;border-color:#405748!important;color:#f0f4ec!important}
+body.dark .catalogue-copy h2{color:#f2f6ed!important}body.dark .catalogue-copy p,body.dark .catalogue-eyebrow,body.dark .catalogue-note{color:#c0d2be!important}
+body.dark .feature-blue,body.dark .feature-mint,body.dark .feature-amber,body.dark .feature-violet,body.dark .feature-rose,body.dark .feature-sky,body.dark .feature-purple,body.dark .feature-cyan,body.dark .feature-gold{background:#293b30!important;color:#e8f0e5!important;border-color:#435847!important}
+body.dark .popular-cover,body.dark .book-thumb{filter:brightness(.88) saturate(.85)}
+body.dark .status.available{background:#254a39!important;color:#a8e4c6!important}body.dark .status.borrowed{background:#4a3b29!important;color:#f2cc91!important}body.dark .status.overdue{background:#4b2d30!important;color:#ffb6b3!important}body.dark .status.returned{background:#2b3c56!important;color:#c0d0ff!important}
+body.dark .badge,body.dark .pill,body.dark .tag,body.dark .category-pill,body.dark .home-card-more{background:#304637!important;color:#d6e7d3!important;border-color:#48634e!important}
+body.dark .empty-state,body.dark .home-empty{color:#c4d1c3!important}
+body.dark .theme-toggle{background:rgba(35,54,42,.96)!important;color:#f1f4e9!important;border-color:#59725b!important;box-shadow:0 7px 22px #0005!important}
+body.dark .toast{background:#2b4032!important;color:#f3f6ef!important;border:1px solid #4a6250!important}
+body.dark .overlay{background:rgba(5,12,8,.78)!important}
+@media(prefers-reduced-motion:no-preference){body,body .panel,body .card,body .stat-card,body .home-card,body .topbar,body .catalogue-spotlight,body input,body select,body textarea{transition:background-color .25s ease,color .25s ease,border-color .25s ease,box-shadow .25s ease}}
+
+/* BOOKISLE dark-mode polish v2: editorial hero, readable catalogue and loan records */
+body.dark .hero{
+  min-height:210px!important;
+  border-radius:24px!important;
+  background-image:linear-gradient(90deg,rgba(15,35,25,.96) 0%,rgba(18,43,32,.87) 48%,rgba(18,43,38,.42) 100%),url('/assets/library-banner.jpg')!important;
+  background-size:cover!important;background-position:center!important;
+  border:1px solid rgba(190,220,190,.22)!important;
+  box-shadow:0 18px 45px rgba(0,0,0,.22),inset 0 1px rgba(255,255,255,.06)!important;
+  color:#fffaf0!important;overflow:hidden!important
+}
+body.dark .hero:after{border-color:#dcebdc26!important;box-shadow:0 0 0 42px #dcebdc0b,0 0 0 84px #dcebdc08!important}
+body.dark .hero h1,body.dark .hero h2,body.dark .hero .eyebrow,body.dark .hero-art{color:#fffaf0!important;text-shadow:0 2px 18px #07180f55}
+body.dark .hero p{color:#e0e9dc!important}
+body.dark .catalogue-search-hero{
+  background:linear-gradient(115deg,#263e30 0%,#263d32 58%,#203c39 100%)!important;
+  border-color:#49634e!important;color:#f5f5e9!important
+}
+body.dark .catalogue-search-copy,body.dark .catalogue-search-copy *{color:#f1f5e9}
+body.dark .catalogue-search-copy h2{color:#fffaf0!important}
+body.dark .catalogue-search-copy p,body.dark .catalogue-kicker,body.dark .catalogue-search-note{color:#cbdcc7!important}
+body.dark .catalogue-search-note{opacity:1!important}
+/* Search field is one rounded capsule; no square input block inside it. */
+body.dark .reader-searchbar{
+  display:flex!important;align-items:center!important;gap:10px!important;
+  min-height:50px!important;padding:5px 6px 5px 15px!important;
+  border:1px solid #66836b!important;border-radius:999px!important;
+  background:#f7f5eb!important;box-shadow:0 8px 22px #06180f25!important;overflow:hidden!important
+}
+body.dark .reader-searchbar svg{flex:0 0 18px!important;color:#59765d!important}
+body.dark .reader-searchbar input,body.dark .reader-searchbar input#bookSearch{
+  flex:1 1 auto!important;min-width:0!important;width:100%!important;height:38px!important;
+  margin:0!important;padding:0 8px!important;border:0!important;border-radius:0!important;
+  outline:0!important;box-shadow:none!important;background:transparent!important;
+  color:#20372a!important;font-size:14px!important
+}
+body.dark .reader-searchbar input::placeholder{color:#697c6d!important;opacity:1!important}
+body.dark .reader-searchbar button{flex:0 0 auto!important;min-width:88px!important;height:38px!important;border:0!important;border-radius:999px!important;background:#315d40!important;color:#fffdf4!important;font-weight:800!important}
+body.dark .reader-hot-tags strong{color:#f2f5e9!important}
+body.dark .reader-hot-tags button{background:#314a38!important;color:#eaf2e5!important;border:1px solid #4b674f!important}
+/* Stronger contrast for all catalogue cards and general copy. */
+body.dark .section,body.dark .catalogue-section,body.dark .catalogue-results-head{color:#eef4e9!important}
+body.dark .section-head h2,body.dark .catalogue-results-head strong,body.dark .book h3,body.dark .book-title,body.dark .book-card h3{color:#f7f6ec!important}
+body.dark .section-head p,body.dark .catalogue-results-head small,body.dark .book p,body.dark .book-author,body.dark .book-code,body.dark .book-location,body.dark .renewal-note{color:#c3d2c2!important}
+body.dark .book,body.dark .book-card,body.dark .booking-card,body.dark .room,body.dark .location-detail-card,body.dark .loan-detail-item{background:#24372a!important;color:#f1f5e9!important;border-color:#49624d!important}
+body.dark .book-location{background:#263f37!important;color:#bce4e8!important;border-color:#42645a!important}
+body.dark .pill{background:#304d39!important;color:#dff2d8!important;border-color:#4b6b50!important}
+body.dark .pill.out{background:#4b3030!important;color:#ffd0c8!important;border-color:#764847!important}
+body.dark .status{background:#2c4b37!important;color:#c8f0d1!important}
+body.dark .status.overdue{background:#542f32!important;color:#ffd0cc!important}
+body.dark .status.returned,body.dark .status.cancelled{background:#344252!important;color:#d4e0f1!important}
+body.dark .loan-title-link{color:#f7f6ec!important;font-size:15px!important;font-weight:750!important}
+body.dark .loan-detail-btn,body.dark .renew-btn{background:#304b38!important;color:#f1f6e9!important;border-color:#58745c!important;font-size:13px!important;padding:9px 12px!important}
+/* Loan records are a primary workflow: increase type size and row rhythm. */
+#myLoans th{font-size:12px;padding:16px 20px}
+#myLoans td{font-size:14px;padding:18px 20px;line-height:1.55}
+#myLoans td .muted,#myLoans td .loan-location-line{font-size:12px!important;line-height:1.5}
+#myLoans .renewal-note{font-size:12px!important;line-height:1.6;margin-top:5px}
+#myLoans .status{font-size:12px!important;padding:6px 10px}
+#myLoans .loan-title-link{font-size:15px!important;line-height:1.5}
+#myLoans .loan-detail-btn,#myLoans .renew-btn{font-size:12px;padding:9px 11px}
+body.dark #myLoans th{background:#2b4232!important;color:#e1ecdc!important}
+body.dark #myLoans td{color:#e5ede1!important;border-color:#405544!important}
+body.dark #myLoans td .muted,body.dark #myLoans td .loan-location-line{color:#c3d4c2!important}
+body.dark .empty,body.dark .empty-state,body.dark .loading{color:#d0ddce!important}
+/* Prevent low-contrast inline text, disabled buttons and form hints. */
+body.dark .hint,body.dark .field label,body.dark .field small,body.dark .avatar-help,body.dark .quick-row span{color:#c1d0bf!important}
+body.dark button:disabled{color:#aab8a8!important;background:#344438!important;border-color:#4a5e4c!important;opacity:1!important}
+body.dark .feedback-card,body.dark #readerFeedback form{color:#edf3e8!important}
+body.dark #readerFeedback h2,body.dark #readerFeedback h3{color:#f5f5e9!important}
+body.dark #readerFeedback p,body.dark #readerFeedback label,body.dark #readerFeedback .muted{color:#c5d4c3!important}
+@media(max-width:700px){body.dark .hero{min-height:180px!important;background-position:center!important}body.dark .reader-searchbar{gap:5px!important;padding-left:10px!important}body.dark .reader-searchbar button{min-width:66px!important}#myLoans th,#myLoans td{padding:13px 14px}}
+
+/* BOOKISLE dark-mode polish v3: rounded masthead and stronger hierarchy */
+body.dark .topbar,body.dark header.topbar{
+  margin:10px 12px 14px!important;
+  width:calc(100% - 24px)!important;
+  box-sizing:border-box!important;
+  border:1px solid #405847!important;
+  border-radius:20px!important;
+  overflow:hidden!important;
+  background:linear-gradient(110deg,#20372a 0%,#263c2e 72%,#203a35 100%)!important;
+  box-shadow:0 10px 26px rgba(7,18,11,.18),inset 0 1px rgba(255,255,255,.04)!important;
+}
+body.dark .topbar .brand,body.dark .topbar .brand-name,body.dark .topbar .brand-title,
+body.dark .topbar .brand-subtitle,body.dark .topbar .reader-name,body.dark .topbar .user-name,
+body.dark .topbar .account-name,body.dark .topbar .account-meta,body.dark .topbar .reader-id,
+body.dark .topbar strong,body.dark .topbar b{color:#f6f5e9!important}
+body.dark .topbar small,body.dark .topbar .muted,body.dark .topbar .reader-account,
+body.dark .topbar .account-subtitle{color:#c7d8c6!important}
+body.dark .topbar button,body.dark .topbar .secondary-btn,body.dark .topbar .icon-btn{
+  color:#f5f5e9!important;background:#2d4635!important;border-color:#506b55!important;border-radius:11px!important
+}
+/* Statistics: labels and values must not fade into the card surface. */
+body.dark .stat-card,body.dark .stat,body.dark .stats .stat-card,body.dark .seat-stats .stat-card{
+  background:#202f26!important;border-color:#465d49!important;color:#f3f5eb!important
+}
+body.dark .stat-card .stat-label,body.dark .stat .stat-label,body.dark .stat-card .stat-foot,
+body.dark .stat .stat-foot,body.dark .stats .stat-label,body.dark .stats .stat-foot{
+  color:#c9d9c8!important;opacity:1!important
+}
+body.dark .stat-card .stat-value,body.dark .stat strong,body.dark .stat-value,
+body.dark .stats .stat-value{color:#f7f6eb!important;opacity:1!important;text-shadow:none!important}
+body.dark .stat-icon{filter:saturate(.9) brightness(1.08)}
+/* Community/discussion areas: remove bright islands and strengthen text contrast. */
+body.dark #communityPage,body.dark #communityPage .view-intro,body.dark #communityPage .section-toolbar,
+body.dark #communityPage .panel-head,body.dark #communityPage .panel-title-row{
+  background:#18251d!important;color:#f5f5e9!important;border-color:#3e5544!important
+}
+body.dark #communityPage .panel,body.dark #communityPage .table-panel,
+body.dark #communityPage .community-admin-table,body.dark #communityPage .community-admin-summary,
+body.dark #communityPage .rating-admin-card{
+  background:#202f26!important;color:#edf4e9!important;border-color:#455c49!important
+}
+body.dark #communityPage h1,body.dark #communityPage h2,body.dark #communityPage h3,
+body.dark #communityPage .panel-title,body.dark #communityPage .section-head h2,
+body.dark #communityPage .rating-admin-info strong{color:#fbf8ec!important}
+body.dark #communityPage p,body.dark #communityPage .panel-sub,body.dark #communityPage .toolbar-note,
+body.dark #communityPage .subtle-count,body.dark #communityPage .rating-admin-info small,
+body.dark #communityPage .rating-admin-count,body.dark #communityPage .discussion-cell,
+body.dark #communityPage .empty-state{color:#c9d8c8!important;opacity:1!important}
+body.dark #communityPage .rating-admin-cover{background:#2a4031!important;border:1px solid #465d49!important}
+body.dark #communityPage select,body.dark #communityPage textarea,body.dark #communityPage input{
+  background:#142219!important;color:#f4f5e9!important;border-color:#4b654f!important
+}
+body.dark #communityPage option{background:#18271e!important;color:#f4f5e9!important}
+body.dark #communityPage th{background:#2b4232!important;color:#f0f4e9!important;border-color:#435947!important}
+body.dark #communityPage td{background:#202f26!important;color:#e5eee2!important;border-color:#3b5140!important}
+body.dark #communityPage tbody tr:hover td{background:#293e30!important}
+/* Broad catch for secondary text that was rendered with low-opacity inline styles. */
+body.dark .stat-card [style*="color:#9"],body.dark .stat-card [style*="color: #9"],
+body.dark .panel [style*="color:#9"],body.dark .panel [style*="color: #9"],
+body.dark .section [style*="color:#9"],body.dark .section [style*="color: #9"]{color:#c3d4c2!important;opacity:1!important}

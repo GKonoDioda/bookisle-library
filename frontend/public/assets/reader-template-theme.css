@@ -1,0 +1,85 @@
+:root{--reader-blue:#3c70e2;--reader-navy:#1b3b6b;--reader-line:#e5eefb;--reader-muted:#8da1bd}
+body{background:#f4f8fe;color:#1d3864}
+.shell{max-width:1540px;padding:0 28px 48px}
+.topbar{height:70px;border-bottom-color:#e3ebf7}
+.mark{background:linear-gradient(140deg,#80b4ff,#3d6fe2);box-shadow:0 7px 18px #3769d82d}
+.btn:hover{border-color:#b8cdf9;color:#376bda}
+.primary{background:linear-gradient(120deg,#477ff0,#3464dc);box-shadow:0 6px 14px #3268dc20}
+.primary:hover{background:#2e5fd2}
+.hero{min-height:174px;height:174px;padding:0;margin:16px 0 18px;border-radius:16px;background:#1f3f73 url('/assets/library-banner.jpg') center/cover no-repeat;box-shadow:0 8px 26px #2b56910d}
+.hero>div,.hero-art{display:none!important}
+.stats{gap:13px;margin-bottom:18px}
+.stat{border-color:#e6eef9;box-shadow:0 6px 20px #254e8e07}
+.stat-icon{border-radius:14px}
+.section{border-color:#e5edf8;border-radius:16px;box-shadow:0 8px 26px #254e8e08;margin-top:18px}
+.catalogue-section{overflow:hidden}
+.catalogue-search-hero{min-height:205px;display:grid;grid-template-columns:220px minmax(0,1fr) 158px;align-items:center;gap:10px;background:linear-gradient(105deg,#ebf1ff 0%,#e5f6ff 58%,#e4f7fa 100%);border-bottom:1px solid #edf2fa;padding:0 20px 0 0}
+.catalogue-search-art{height:204px;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.catalogue-search-art img{width:220px;height:204px;object-fit:contain;mix-blend-mode:multiply}
+.catalogue-search-copy{padding:20px 0;min-width:0}
+.catalogue-kicker{font-size:9px;font-weight:800;letter-spacing:2px;color:#7295d0}
+.catalogue-search-copy h2{margin:7px 0 4px;font-size:25px;color:#1f4686;letter-spacing:.3px}
+.catalogue-search-copy>p{color:#738fb9;font-size:11px;margin:0 0 15px}
+.reader-searchbar{height:45px;display:flex;align-items:center;gap:10px;border:1px solid #e4edfa;border-radius:24px;background:white;padding:4px 5px 4px 15px;box-shadow:0 7px 18px #376bc812;max-width:700px}
+.reader-searchbar svg{height:16px;width:16px;color:#8ca8da;flex:none}
+.reader-searchbar input{height:100%;flex:1;min-width:0;border:0;background:transparent;outline:none;box-shadow:none!important;font-size:11px;color:#294875}
+.reader-searchbar button{height:35px;min-width:87px;border:0;border-radius:20px;background:linear-gradient(120deg,#4a83f1,#3566df);color:white;font-size:11px;font-weight:750}
+.reader-hot-tags{display:flex;align-items:center;gap:7px;flex-wrap:wrap;margin-top:12px;color:#284d88;font-size:10px}
+.reader-hot-tags button{border:1px solid #e7effc;background:#ffffffc9;border-radius:16px;padding:5px 10px;color:#5a79aa;font-size:10px}
+.reader-hot-tags button:hover{background:#3d6ddd;color:#fff;border-color:#3d6ddd}
+.catalogue-search-note{text-align:center;font-family:"KaiTi","STKaiti",serif;font-size:16px;color:#7898d2;line-height:1.8;transform:rotate(-3deg)}
+.catalogue-search-note span{display:block;font-size:27px;line-height:1;color:#8cacdf}
+.catalogue-results-head{display:flex;align-items:center;justify-content:space-between;gap:15px;padding:18px 22px 0}
+.catalogue-results-head>div{display:grid;gap:5px}
+.catalogue-results-head strong{font-size:14px;color:#1e3f70}
+.catalogue-results-head small{font-size:10px;color:#98a9c1}
+.catalogue-results-head>span{font-size:10px;color:#88a0c3;background:#f4f7fd;border:1px solid #edf2fa;border-radius:20px;padding:6px 10px;white-space:nowrap}
+.book-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;padding:16px 18px 20px}
+.book.book-card{border:1px solid #e7eef9;border-radius:13px;padding:12px;display:flex;flex-direction:column;gap:10px;min-width:0;background:linear-gradient(180deg,#fff,#fcfdff);box-shadow:0 4px 14px #234b8505;transition:transform .18s,box-shadow .18s,border-color .18s}
+.book.book-card:hover{transform:translateY(-3px);box-shadow:0 11px 24px #254d8f12;border-color:#d0def7}
+.book-cover{height:150px;position:relative;display:grid;place-items:center;overflow:hidden;border-radius:9px;background:#f1f5ff;box-shadow:inset 0 0 0 1px #ffffff70}
+.book-cover>img{height:100%;width:100%;object-fit:cover;display:block}
+.book-cover>span:not(.cover-ribbon){width:100%;height:100%;display:grid;place-items:center;font-size:42px}
+.cover-blue{background:linear-gradient(145deg,#dfeaff,#d1dfff)}.cover-mint{background:linear-gradient(145deg,#e4f8ef,#d1f2e4)}.cover-amber{background:linear-gradient(145deg,#fff0da,#ffe2bb)}.cover-violet{background:linear-gradient(145deg,#efe7ff,#e2d4ff)}.cover-rose{background:linear-gradient(145deg,#ffeaf0,#fbd6e0)}
+.cover-ribbon{position:absolute!important;top:7px;left:7px;width:auto!important;height:auto!important;display:block!important;padding:4px 7px;border-radius:6px;background:#ffffffd9;color:#5c75a0;font-size:9px;font-weight:700;box-shadow:0 2px 5px #26467a0c}
+.book-card-body{min-width:0;display:flex;flex-direction:column;gap:5px;flex:1}
+.book-category{align-self:flex-start;background:#f2f6fd;color:#7c94b7;padding:3px 7px;border-radius:5px;font-size:9px}
+.book.book-card h3{font-size:12px;line-height:1.6;color:#203f70;margin:2px 0 0;min-height:38px;overflow-wrap:anywhere}
+.book.book-card p{margin:0;font-size:10px;line-height:1.55}
+.book-author{color:#8298b8!important}
+.book-code{color:#a0aec2;font-size:9px!important}
+.book-rating-row{display:flex;align-items:center;gap:7px;margin-top:3px;color:#e4a328;font-size:11px;font-weight:800}
+.book-rating-row small{font-size:9px;color:#9aaac1;font-weight:500}
+.book-card-footer{display:flex;align-items:center;justify-content:space-between;gap:5px;flex-wrap:wrap;margin-top:auto;padding-top:6px}
+.book-card-footer .pill{font-size:9px;padding:5px 7px}
+.book-community-link{background:transparent;color:#4779db;font-size:9px;padding:5px 0;font-weight:700;white-space:nowrap}
+.book-community-link:hover{color:#1c4fb7}
+.renew-btn{border:1px solid #bfd1fb;border-radius:7px;padding:6px 10px;background:#f2f6ff;color:#3567d3;font-size:10px;font-weight:750}
+.renew-btn:hover{background:#e5eeff}
+.renewal-note{font-size:9px;color:#97a8c0;margin-top:5px}
+#bookCommunity .section-head,#readerFeedback .section-head,#myLoans .section-head,#seatBooking .section-head{background:linear-gradient(90deg,#fff,#fbfdff)}
+@media(max-width:1150px){.book-grid{grid-template-columns:repeat(4,minmax(0,1fr))}.catalogue-search-hero{grid-template-columns:165px minmax(0,1fr) 120px}.catalogue-search-art img{width:175px}.catalogue-search-note{font-size:13px}}
+@media(max-width:850px){.shell{padding:0 16px 36px}.catalogue-search-hero{grid-template-columns:125px minmax(0,1fr);padding-right:14px}.catalogue-search-art img{width:140px}.catalogue-search-note{display:none}.book-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:620px){.shell{padding:0 10px 28px}.hero{height:115px;min-height:115px;margin:12px 0}.stats{gap:7px}.stat{padding:12px 8px;gap:7px}.stat strong{font-size:18px}.catalogue-search-hero{grid-template-columns:1fr;padding:12px}.catalogue-search-art{display:none}.catalogue-search-copy{padding:9px}.catalogue-search-copy h2{font-size:21px}.reader-searchbar{height:42px}.reader-searchbar button{min-width:65px}.reader-hot-tags{gap:5px}.reader-hot-tags strong{width:100%}.catalogue-results-head{padding:14px 13px 0;align-items:flex-start}.catalogue-results-head small{max-width:220px;line-height:1.5}.book-grid{grid-template-columns:repeat(2,minmax(0,1fr));padding:12px;gap:8px}.book.book-card{padding:8px;gap:8px}.book-cover{height:130px}.book.book-card h3{font-size:11px}.book-card-footer{align-items:flex-start;flex-direction:column}.book-community-link{padding:2px 0}}
+
+
+/* BOOKISLE unified Oriental literary theme */
+:root{--reader-blue:#496b4c;--reader-navy:#294632;--reader-line:#e7e0d0;--reader-muted:#8b927d}
+body{background:#f5f2e8!important;color:#2d4232!important}
+.topbar{border-bottom-color:#e7e0d0!important}
+.mark{background:linear-gradient(140deg,#71906b,#294632)!important;box-shadow:0 7px 18px #29463235!important}
+.btn:hover{border-color:#a5b596!important;color:#35583b!important}
+.primary{background:linear-gradient(120deg,#587653,#35583b)!important;box-shadow:0 6px 14px #29463220!important}
+.primary:hover{background:#294632!important}
+.hero{background-color:#294632!important;box-shadow:0 8px 26px #29463215!important}
+.stat,.section{background:#fffdf7!important;border-color:#e7e0d0!important;box-shadow:0 8px 26px #2946320b!important}
+.catalogue-search-hero{background:linear-gradient(105deg,#f3efdf 0%,#e9efe2 58%,#e1ece2 100%)!important;border-bottom-color:#e7e0d0!important}
+.catalogue-kicker{color:#738b64!important}
+.catalogue-search-copy h2{color:#294632!important}
+.catalogue-search-copy>p{color:#7f8d75!important}
+.reader-searchbar{border-color:#e5dfcf!important}
+.reader-searchbar button{background:linear-gradient(120deg,#587653,#35583b)!important}
+.reader-hot-tags button:hover{background:#496b4c!important;border-color:#496b4c!important}
+.catalogue-search-note{color:#738b64!important}
+.catalogue-search-note span{color:#496b4c!important}
+

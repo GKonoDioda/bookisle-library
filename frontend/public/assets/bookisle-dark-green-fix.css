@@ -1,0 +1,133 @@
+/* BOOKISLE 2.4 – dark forest theme consistency patch.
+   CSS-only, loaded after all existing themes and page styles. */
+body.dark {
+  --ui-canvas:#15231b;--ui-surface:#213328;--ui-raised:#293c2f;
+  --ui-text:#edf5ec;--ui-secondary:#b7c9b6;--ui-border:#405746;
+  --ui-accent:#85ad87;--ui-accent-hover:#a0c19b;--ui-soft:#304739;
+  --ui-shadow:0 12px 34px rgba(3,13,7,.23);
+  --bg:#15231b;--panel:#213328;--ink:#edf5ec;--muted:#b7c9b6;
+  --line:#405746;--teal:#85ad87;--teal-soft:#304739;
+  --blue:#a9c9ac;--blue-soft:#2e4535;
+  background:radial-gradient(circle at 4% 2%,#213c2a 0%,transparent 39%),#15231b!important;
+  color:#edf5ec!important;
+}
+/* Reader hero: catalogue art and action area */
+body.dark:has(.catalogue-section) .catalogue-search-hero {
+  background:linear-gradient(112deg,#263e2d 0%,#1f3729 55%,#2c4833 100%)!important;
+  border:1px solid #47624a!important;
+}
+body.dark:has(.catalogue-section) .catalogue-search-art img {
+  filter:brightness(.75) saturate(.6) sepia(.22) hue-rotate(50deg)!important;
+  mix-blend-mode:normal!important;
+  border-radius:16px!important;
+}
+body.dark:has(.catalogue-section) .catalogue-kicker,
+body.dark:has(.catalogue-section) .catalogue-search-note,
+body.dark:has(.catalogue-section) .catalogue-search-note span{color:#b2ceae!important}
+body.dark:has(.catalogue-section) .catalogue-search-copy h2{color:#f0f6eb!important}
+body.dark:has(.catalogue-section) .catalogue-search-copy>p{color:#c8dac8!important}
+body.dark:has(.catalogue-section) .reader-hot-tags{color:#d1e3d0!important}
+body.dark:has(.catalogue-section) .reader-searchbar{background:#17281d!important;border-color:#49654c!important}
+body.dark:has(.catalogue-section) .reader-searchbar input{background:transparent!important;color:#eff7ed!important}
+body.dark:has(.catalogue-section) .reader-searchbar button{background:#638b68!important;color:#fff!important}
+/* Sections currently producing white blocks with washed out text. */
+body.dark:has(.catalogue-section) .section,
+body.dark:has(.catalogue-section) .section-head,
+body.dark:has(.catalogue-section) .catalogue-results-head,
+body.dark:has(.catalogue-section) .catalogue-section,
+body.dark:has(.catalogue-section) #bookCommunity .section-head,
+body.dark:has(.catalogue-section) #readerFeedback .section-head,
+body.dark:has(.catalogue-section) #myLoans .section-head,
+body.dark:has(.catalogue-section) #seatBooking .section-head{
+  background:#213328!important;
+  background-image:none!important;
+  color:#edf5ec!important;
+  border-color:#405746!important;
+}
+body.dark:has(.catalogue-section) .section-head h2,
+body.dark:has(.catalogue-section) .section-head h3,
+body.dark:has(.catalogue-section) .section-head strong,
+body.dark:has(.catalogue-section) .catalogue-results-head strong,
+body.dark:has(.catalogue-section) #bookCommunity h3,
+body.dark:has(.catalogue-section) #readerFeedback h3,
+body.dark:has(.catalogue-section) #myLoans h3{color:#f0f6ec!important}
+body.dark:has(.catalogue-section) .section-head p,
+body.dark:has(.catalogue-section) .catalogue-results-head small,
+body.dark:has(.catalogue-section) .section-head .muted{color:#b8cbb8!important}
+body.dark:has(.catalogue-section) .community-current-book,
+body.dark:has(.catalogue-section) #bookCommunity .community-current-book,
+body.dark:has(.catalogue-section) #bookCommunity .community-comment,
+body.dark:has(.catalogue-section) #myFeedbackList>*,
+body.dark:has(.catalogue-section) #discussionList>*{
+  background:#293e30!important;border-color:#49634c!important;color:#e3f0e1!important;
+}
+body.dark:has(.catalogue-section) #communityBook,
+body.dark:has(.catalogue-section) #refreshLoans,
+body.dark:has(.catalogue-section) .btn,
+body.dark:has(.catalogue-section) input,
+body.dark:has(.catalogue-section) select,
+body.dark:has(.catalogue-section) textarea{
+  background:#18291f!important;border-color:#49634c!important;color:#eaf4e9!important;
+}
+body.dark:has(.catalogue-section) #readerFeedback label,
+body.dark:has(.catalogue-section) #bookCommunity label,
+body.dark:has(.catalogue-section) #feedbackForm label{color:#dcebd9!important}
+body.dark:has(.catalogue-section) #bookCommunity hr,
+body.dark:has(.catalogue-section) #readerFeedback hr{border-top-color:#405746!important}
+body.dark:has(.catalogue-section) .primary,
+body.dark:has(.catalogue-section) .reader-searchbar button{background:#638b68!important;color:#fff!important;border-color:#638b68!important}
+body.dark:has(.catalogue-section) .primary:hover,
+body.dark:has(.catalogue-section) .reader-searchbar button:hover{background:#729d78!important}
+body.dark:has(.catalogue-section) .btn:hover{border-color:#84aa83!important;color:#f5faf1!important}
+/* Loan table is entirely forest green, including stripes and header */
+body.dark:has(.catalogue-section) #myLoans .table-scroll,
+body.dark:has(.catalogue-section) #myLoans table,
+body.dark:has(.catalogue-section) #myLoans tbody,
+body.dark:has(.catalogue-section) #myLoans tr,
+body.dark:has(.catalogue-section) #myLoans td{background:#213328!important;color:#e5eee2!important;border-color:#3d5441!important}
+body.dark:has(.catalogue-section) #myLoans th,
+body.dark:has(.catalogue-section) #myLoans thead,
+body.dark:has(.catalogue-section) #myLoans thead tr{background:#2e4737!important;color:#e9f3e7!important;border-color:#49634c!important}
+body.dark:has(.catalogue-section) #myLoans tbody tr:hover td{background:#304938!important}
+/* Other reader cards and tables */
+body.dark:has(.catalogue-section) .book-grid,
+body.dark:has(.catalogue-section) .book-card,
+body.dark:has(.catalogue-section) .room,
+body.dark:has(.catalogue-section) .booking-card{background:#213328!important;border-color:#405746!important;color:#edf5ec!important}
+body.dark:has(.catalogue-section) .book-card h3{color:#edf5ec!important}
+body.dark:has(.catalogue-section) .book-card p,
+body.dark:has(.catalogue-section) .book-code,
+body.dark:has(.catalogue-section) .book-author{color:#b7c9b6!important}
+body.dark:has(.catalogue-section) .book-category,
+body.dark:has(.catalogue-section) .cover-ribbon{background:#304b39!important;color:#e1f0dc!important}
+/* Login: override the old navy and blue rules from earlier CSS */
+body.dark:has(.form-side){background:radial-gradient(circle at 15% 5%,#243f2c 0%,transparent 39%),#101c15!important;color:#edf5ec!important}
+body.dark:has(.form-side) .shell{background:#1b2b21!important;border-color:#435e49!important;box-shadow:0 30px 90px rgba(0,0,0,.38)!important}
+body.dark:has(.form-side) .shell .hero{background:linear-gradient(150deg,#1c3423 0%,#2a4931 64%,#365b43 100%)!important}
+body.dark:has(.form-side) .form-side{background:#1d2d23!important;color:#edf5ec!important}
+body.dark:has(.form-side) .welcome,
+body.dark:has(.form-side) .field label{color:#edf5ec!important}
+body.dark:has(.form-side) .sub,
+body.dark:has(.form-side) .smallnote{color:#b7c9b6!important}
+body.dark:has(.form-side) .tabs{background:#14251a!important;border-color:#405746!important}
+body.dark:has(.form-side) .tab{background:transparent!important;color:#c1d1bf!important}
+body.dark:has(.form-side) .tab.active{background:#35533c!important;color:#f1f8ee!important;border-color:#5b795f!important}
+body.dark:has(.form-side) .field input{background:#132319!important;border-color:#4c6750!important;color:#edf5ec!important}
+body.dark:has(.form-side) .field input::placeholder{color:#a1b3a0!important}
+body.dark:has(.form-side) .mark{background:linear-gradient(135deg,#709977,#40684a)!important}
+body.dark:has(.form-side) button.primary,
+body.dark:has(.form-side) .primary{background:linear-gradient(110deg,#6e9772,#476c50)!important;color:#fff!important;border-color:#5a805e!important}
+body.dark:has(.form-side) .hint,
+body.dark:has(.form-side) .register-box{background:#293e30!important;color:#d6e5d4!important;border-color:#466249!important}
+body.dark:has(.form-side) .feature{background:#ffffff09!important;border-color:#77977b44!important;color:#eaf3e7!important}
+body.dark:has(.form-side) .hero h1,
+body.dark:has(.form-side) .hero p,
+body.dark:has(.form-side) .brand strong{color:#f4f8f0!important}
+body.dark:has(.form-side) .hero .eyebrow{color:#d9d1a6!important}
+/* profile and admin: preserve consistent green tokens */
+body.dark:has(.sidebar) .sidebar{background:linear-gradient(175deg,#12271b,#1d3324)!important}
+body.dark:has(.sidebar) .main,body.dark:has(.sidebar) .topbar{background:#17261c!important}
+body.dark:has(.field-grid) .panel,
+body.dark:has(.field-grid) .field input,
+body.dark:has(.field-grid) .field select,
+body.dark:has(.field-grid) .field textarea{background:#213328!important;color:#edf5ec!important;border-color:#405746!important}

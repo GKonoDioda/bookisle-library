@@ -1,0 +1,32 @@
+/* BOOKISLE 2.6 final forest-mode conflicts fix. CSS only. */
+body.dark { --bookisle-page:#15231b; --bookisle-card:#213328; --bookisle-card-deep:#192b21; --bookisle-line:#435b47; --bookisle-fg:#edf5ec; --bookisle-muted:#bacdb9; --bookisle-green:#85ad87; }
+/* Neutralize old light/navy backgrounds on nested content areas. */
+body.dark :is(.section-head,.catalogue-results-head,.section-toolbar,.home-card-head,.panel-head,.table-footer,.form-head,.form-body,.form-actions,.community-admin-summary,.loan-overview,.loan-small,.seat-layout,.seat-controls,.seat-detail,.seat-map,.seat-grid-wrap,.my-reservations,.reservation-row,.booking-card,.selected,.room,.room-label,.table-scroll,.table-wrap,.home-popular,.popular-book,.settings-card,.catalogue-results-head>span,#bookCommunity .section-head,#readerFeedback .section-head,#myLoans .section-head,#seatBooking .section-head){background-color:var(--bookisle-card)!important;background-image:none!important;color:var(--bookisle-fg)!important;border-color:var(--bookisle-line)!important}
+body.dark :is(.section-head,.catalogue-results-head,.section-toolbar,.panel-head,.home-card-head,.form-head) :is(h1,h2,h3,h4,strong,label),body.dark :is(#bookCommunity,#readerFeedback,#myLoans,#seatBooking) .section-head h2{color:var(--bookisle-fg)!important;opacity:1!important}
+body.dark :is(.section-head,.catalogue-results-head,.section-toolbar,.panel-head,.home-card-head,.form-head) :is(p,small,span:not(.pill):not(.badge)),body.dark :is(#bookCommunity,#readerFeedback,#myLoans,#seatBooking) .section-head p{color:var(--bookisle-muted)!important;opacity:1!important}
+body.dark :is(.search,.search-global,.reader-searchbar,.home-search,.filter-input,.filter-select,.control select,.control input,.field input,.field select,.field textarea,.modal-form input,.modal-form select,.modal-form textarea,.seat-controls select,.seat-controls input,#bookCommunity select,#readerFeedback textarea){background-color:var(--bookisle-card-deep)!important;background-image:none!important;color:var(--bookisle-fg)!important;border-color:#4d6952!important}
+body.dark :is(select option,optgroup){background-color:#1d3124!important;color:var(--bookisle-fg)!important}
+body.dark :is(.reader-searchbar input,.home-search input,.filter-input input){background:transparent!important;border:none!important;color:var(--bookisle-fg)!important}
+body.dark :is(.book-card,.community-comment,.community-current-book,.feedback-item,.discussion-item,.review-item,.reservation-card,.seat-detail-panel,.seat-map-panel,.seat-list-panel,.settings-card,.modal-card,.modal-content,.popconfirm-card,.profile-card,.card,.panel,.stat-card,.stat,.section){background-color:var(--bookisle-card)!important;border-color:var(--bookisle-line)!important;color:var(--bookisle-fg)!important}
+body.dark :is(th,thead,thead tr,#myLoans th,#booksPage th,#readersPage th,#loansPage th){background:#2b4434!important;color:#edf5ec!important;border-color:#4a6650!important}
+body.dark :is(td,tbody tr,.table-scroll table){background:#213328!important;color:#e7f2e4!important;border-color:#435b47!important}
+body.dark :is(tbody tr:hover,tbody tr:hover td){background:#2c4735!important}
+body.dark :is(.catalogue-search-hero,.catalogue-spotlight){background:linear-gradient(115deg,#253e2b,#213a29 65%,#2e5038)!important;border-color:#4b6950!important}
+body.dark :is(.catalogue-search-copy h2,.catalogue-copy h2,.catalogue-kicker,.catalogue-eyebrow,.catalogue-search-note){color:#edf5ec!important}
+body.dark :is(.hot-searches button,.reader-hot-tags button,.category-shortcut,.cover-ribbon,.book-category,.renew-btn){background:#304b39!important;color:#e4f1e2!important;border-color:#4f7156!important}
+body.dark :is(.primary,.primary-btn,.btn-primary,.reader-searchbar button,.home-search button,button.primary){background:#608765!important;background-image:none!important;color:#fff!important;border-color:#608765!important}
+body.dark :is(.btn,.secondary-btn,.loan-detail-btn,.book-community-link,.icon-btn,.close-btn){background:#304738!important;color:#eaf4e7!important;border-color:#516f57!important}
+body.dark :is(.seat,.seat-tile){background:#314b39!important;color:#e6f2e2!important;border-color:#6b9071!important}
+body.dark :is(.seat.chosen,.seat-tile.selected){background:#628b68!important;color:#fff!important}
+body.dark :is(.seat.busy,.seat-tile.busy){background:#4a3929!important;color:#f5d39d!important;border-color:#806044!important}
+body.dark :is(.help-card,.info-box,.register-box,.account-info,.identity,.notice,.hint,.alert,.empty,.empty-state,.home-empty,.message){background:#293e2f!important;border-color:#4a6651!important;color:#dcebd9!important}
+body.dark:has(.sidebar) :is(.main,.content,.workspace){background:#15231b!important}
+body.dark:has(.sidebar) .sidebar{background:linear-gradient(180deg,#12251a,#1a3222)!important}
+body.dark:has(.form-side){background:radial-gradient(ellipse at 18% 12%,#25432c,transparent 43%),#101b14!important}
+body.dark:has(.form-side) .shell:has(.form-side){background:#1b3022!important;border-color:#48624c!important}
+body.dark:has(.form-side) .shell:has(.form-side) .hero{background:linear-gradient(150deg,#1a3423,#2b5035 70%,#365e42)!important;color:#edf5ec!important}
+body.dark:has(.form-side) :is(.form-side,.form-wrap){background:#1c2e23!important;color:#edf5ec!important}
+body.dark:has(.form-side) :is(.tabs,.register-box,.feature){background:#293f2f!important;color:#e6f0e4!important;border-color:#4a6650!important}
+body.dark:has(.form-side) :is(.tab.active,.form-side button[type=submit]){background:#628b68!important;color:#fff!important;border-color:#628b68!important}
+body.dark:has(.form-side) :is(.mark,.brand-mark){background:linear-gradient(135deg,#80a987,#466b4e)!important}
+body.dark:has(.field-grid) :is(.layout,.field-grid,.form-actions,.avatar-tools){border-color:#435b47!important}

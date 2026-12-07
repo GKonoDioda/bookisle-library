@@ -1,0 +1,65 @@
+/* BOOKISLE 2.5 | Final dark forest appearance layer.
+   Presentation-only, mounted last. All existing IDs, behavior and endpoints unchanged. */
+body.dark{color-scheme:dark;--ui-canvas:#15231b;--ui-surface:#213328;--ui-raised:#2a3c30;--ui-text:#edf5ec;--ui-secondary:#b9cbb8;--ui-border:#435b47;--ui-accent:#85ad87;--ui-accent-hover:#9abf98;--ui-soft:#2e4837;--ui-shadow:0 12px 32px #04110840;--bg:#15231b;--panel:#213328;--ink:#edf5ec;--muted:#b9cbb8;--line:#435b47;--teal:#85ad87;--teal-soft:#2e4837;--blue:#b1cdb4;--blue-soft:#2c4535;--navy:#15231b;--shadow:0 12px 32px #04110840;background:#15231b!important;color:#edf5ec!important}
+body.dark :is(.main,.content,main,.workspace){color:#edf5ec}
+body.dark :is(.topbar,.page-header,.toolbar){border-color:#435b47!important}
+body.dark :is(.panel,.card,.stat,.stat-card,.section,.table-panel,.home-card,.quick-action,.feature-tile,.book-card,.settings-card,.booking-card,.seat-map-panel,.seat-list-panel,.seat-detail-panel,.room,.layout>aside,.layout>section,.modal-card,.modal-content,.popconfirm-card,.profile-card,.form-card,.community-admin-table,.loan-small){background:#213328!important;background-image:none!important;border-color:#435b47!important;color:#edf5ec!important}
+body.dark :is(.section-head,.catalogue-results-head,.panel-head,.home-card-head,.form-head,.form-body,.table-footer,.section-toolbar,.table-wrap,.table-scroll,.modal-head,.modal-actions,.popconfirm-actions,.community-admin-summary,.my-reservations,.booking-card,.reader-chip,.quick-info,.identity,.selected,.notice-list,.home-category-grid){background-color:#213328!important;background-image:none!important;color:#edf5ec!important;border-color:#435b47!important}
+body.dark :is(h1,h2,h3,h4,h5,h6,.section-head h2,.section-head strong,.panel-title,.view-title,.greeting,.book-title,.book-card h3,.rating-admin-info strong,.feature-text strong,.catalogue-results-head strong,.community-current-book strong,.reservation-row strong,.booking-card h3,.stat-value){color:#edf5ec!important}
+body.dark :is(p,small,.muted,.panel-sub,.greeting-sub,.view-description,.stat-label,.stat-foot,.section-head p,.catalogue-results-head small,.catalogue-results-head>span,.book-author,.book-code,.book-card p,.feature-text small,.settings-card p,.settings-card small,.table-footer,.footer,.toolbar-note,.subtle-count,.reservation-row small,.room-label,.control,.legend,.avatar-help,.hint,.smallnote,.account-text small){color:#b9cbb8!important}
+body.dark :is(.section-head,.catalogue-results-head,.community-admin-summary,#bookCommunity .section-head,#readerFeedback .section-head,#myLoans .section-head,#seatBooking .section-head){background:#213328!important;background-image:none!important}
+body.dark :is(input,select,textarea,.search,.search-global input,.filter-input,.filter-select,.home-search,.reader-searchbar,.control select,.control input,.field input,.field select,.field textarea){background:#17281e!important;background-image:none!important;border-color:#4c6752!important;color:#eff6ed!important;caret-color:#abd1aa}
+body.dark :is(input,textarea)::placeholder{color:#a8bea9!important;opacity:1}
+body.dark :is(input,select,textarea,.filter-input,.filter-select):focus{border-color:#9cc5a2!important;box-shadow:0 0 0 3px #89b99529!important}
+body.dark :is(.reader-searchbar input,.home-search input,.filter-input input,.search-global input){background:transparent!important;border-color:transparent!important;box-shadow:none!important}
+body.dark :is(.primary,.primary-btn,.btn-primary,button.primary,.reader-searchbar button,.home-search button,.renew-btn){background:#638b68!important;background-image:none!important;border-color:#638b68!important;color:#fff!important;box-shadow:0 4px 14px #07170a48!important}
+body.dark :is(.primary,.primary-btn,.btn-primary,button.primary,.reader-searchbar button,.home-search button,.renew-btn):hover{background:#789e7c!important;border-color:#789e7c!important}
+body.dark :is(.btn,.secondary-btn,.icon-btn,.close-btn,.loan-detail-btn,.book-community-link,.avatar-emoji){background:#2a3d30!important;border-color:#526e56!important;color:#e8f3e5!important}
+body.dark :is(.btn,.secondary-btn,.icon-btn,.close-btn,.loan-detail-btn,.book-community-link):hover{background:#344d3a!important;border-color:#7ea987!important;color:#fff!important}
+body.dark :is(.badge,.pill,.tag,.status,.book-category,.cover-ribbon,.category-shortcut,.reader-chip,.nav-count,.new-tag){background:#304a39!important;border-color:#49694e!important;color:#dbeedd!important}
+body.dark :is(.pill.out,.status.overdue,.seat.busy){background:#4a3829!important;color:#f5c893!important;border-color:#74583a!important}
+body.dark :is(.status.returned,.status.cancelled){background:#2e3d32!important;color:#c1d2c1!important}
+body.dark :is(table,thead,tbody,tr,td){background-color:#213328!important;color:#e5f1e4!important;border-color:#405a46!important}
+body.dark :is(th,thead tr,#myLoans th,#booksPage th,#readersPage th,#loansPage th){background:#2c4535!important;color:#e7f4e7!important;border-color:#4a6350!important}
+body.dark :is(tbody tr:hover,tbody tr:hover td){background:#304b39!important}
+body.dark :is(.stat-icon.teal,.stat-icon.blue,.stat-icon.orange,.stat-icon.red,.settings-symbol.blue,.settings-symbol.mint,.settings-symbol.violet,.small-icon,.feature-orb){background:#304a39!important;color:#c8e3c9!important}
+body.dark :is(.feature-blue,.feature-mint,.feature-amber,.feature-violet,.feature-rose,.feature-sky,.feature-purple,.feature-cyan,.feature-gold){background:#263c2d!important;background-image:none!important;color:#dfecdd!important;border-color:#445d48!important}
+body.dark :is(.feature-blue,.feature-mint,.feature-amber,.feature-violet,.feature-rose,.feature-sky,.feature-purple,.feature-cyan,.feature-gold) .feature-orb{background:#466e4f!important;color:#fff!important}
+body.dark :is(.catalogue-search-hero,.catalogue-spotlight,.welcome-panel){background:linear-gradient(112deg,#243c2b,#1d3526 72%,#2a4932)!important;border-color:#49634c!important}
+body.dark :is(.catalogue-search-copy h2,.catalogue-copy h2,.catalogue-kicker,.catalogue-eyebrow,.catalogue-search-note){color:#e5f2e2!important}
+body.dark :is(.catalogue-search-copy>p,.catalogue-copy p,.catalogue-note){color:#c3d7c2!important}
+body.dark :is(.hot-searches button,.reader-hot-tags button,.category-shortcut){background:#2c4433!important;color:#e2f0e0!important;border-color:#4c6a51!important}
+body.dark :is(.hot-searches button,.reader-hot-tags button,.category-shortcut):hover{background:#44684c!important;color:#fff!important}
+body.dark :is(.community-current-book,.community-comment,#discussionList>*,#myFeedbackList>*,.message,.empty,.empty-state,.home-empty,.renewal-note){background:#283d2e!important;color:#d7e7d5!important;border-color:#455f4a!important}
+body.dark :is(.book-cover,.rating-admin-cover){background:#304636!important;border-color:#47614a!important}
+body.dark :is(.seat,.seat-tile){background:#304a38!important;border-color:#608068!important;color:#dfefdc!important}
+body.dark :is(.seat.chosen,.seat-tile.selected){background:#668c6d!important;color:#fff!important;border-color:#a0c5a6!important}
+body.dark :is(.room-label,.selected){background:#293f30!important;border-color:#516b53!important;color:#d7e8d5!important}
+body.dark :is(.modal,.modal-backdrop,.overlay,.popconfirm-backdrop){background-color:#07150cc7!important}
+body.dark :is(.modal-card,.modal-content,.popconfirm-card){background:#25392b!important;border-color:#4b6850!important;color:#edf5ec!important}
+body.dark :is(.toast,.global-toast){background:#2c4433!important;color:#f0f7ee!important;border:1px solid #4d6e54!important}
+body.dark :is(.hero,.template-banner){border-color:#46654b!important}
+body.dark:has(.catalogue-section) .catalogue-search-art img{filter:brightness(.8) saturate(.55) sepia(.12) hue-rotate(36deg)!important}
+body.dark .catalogue-search-art img{mix-blend-mode:normal!important}
+body.dark :is(.theme-toggle,.theme-wash){border-color:#4c6a51!important}
+body.dark :is(.avatar,.mark,.brand-mark,.top-avatar){background:#426548!important;color:#f2f7ee!important}
+body.dark :is(.sidebar){background:linear-gradient(165deg,#11251a,#1c3423)!important;border-color:#354d3b!important}
+body.dark .nav-btn.active{background:#486d4f!important;color:#fff!important}
+body.dark :is(.topbar,header.topbar){background:#1c2e22!important;color:#edf5ec!important}
+body.dark .theme-toggle{background:#293d2e!important;color:#edf5ec!important}
+/* Login: do not allow prior navy gradients to leak into dark mode. */
+body.dark:has(.form-side){background:radial-gradient(ellipse at 15% 10%,#284430,transparent 42%),#101c15!important}
+body.dark:has(.form-side) .shell{background:#1b2c20!important;border-color:#435e49!important}
+body.dark:has(.form-side) .shell .hero{background:linear-gradient(155deg,#1b3423,#2d4d34 74%,#3e6548)!important}
+body.dark:has(.form-side) .form-side{background:#1c2e23!important;color:#edf5ec!important}
+body.dark:has(.form-side) :is(.form-wrap,.welcome,.brand strong,.hero h1,.hero p,.field label){color:#edf5ec!important}
+body.dark:has(.form-side) :is(.sub,.smallnote,.hero-footer){color:#bdcfbb!important}
+body.dark:has(.form-side) :is(.tabs,.register-box,.hint){background:#263c2d!important;border-color:#4c6951!important;color:#e1eee0!important}
+body.dark:has(.form-side) .tab{background:transparent!important;color:#c1d4c0!important}
+body.dark:has(.form-side) .tab.active{background:#486e50!important;color:#fff!important}
+body.dark:has(.form-side) :is(.field input,.field select){background:#16271c!important;color:#edf5ec!important;border-color:#4c6951!important}
+body.dark:has(.form-side) :is(.ambient-orb,.theme-wash){filter:hue-rotate(75deg) saturate(.55)}
+/* Profile */
+body.dark:has(.field-grid) :is(.identity,.form-head,.form-body,.quick-row,.avatar-tools,.big-avatar){background:#213328!important;border-color:#435b47!important;color:#edf5ec!important}
+body.dark:has(.field-grid) :is(.reader-chip,.hint){background:#304838!important;color:#dcebd9!important;border-color:#49654e!important}
+@media (prefers-reduced-motion:reduce){body.dark *{scroll-behavior:auto!important}}

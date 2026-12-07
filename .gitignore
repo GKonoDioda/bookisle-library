@@ -1,0 +1,10 @@
+.idea/*
+!.idea/misc.xml
+!.idea/encodings.xml
+out/
+*.iml
+**/target/
+**/node_modules/
+**/dist/
+**/.env.local
+**/.env.*.local

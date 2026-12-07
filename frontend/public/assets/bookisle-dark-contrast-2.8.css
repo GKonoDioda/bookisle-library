@@ -1,0 +1,30 @@
+/* BOOKISLE 2.8 — screenshot-driven dark-mode contrast and toolbar layout fixes */
+body.dark{--forest-bg:#14231a;--forest-panel:#203329;--forest-panel-2:#293e30;--forest-panel-3:#304936;--forest-line:#45604a;--forest-text:#f0f6ee;--forest-muted:#c0d0bf;--forest-green:#91bd94;background:var(--forest-bg)!important;color:var(--forest-text)!important}
+body.dark :is(.home-card,.home-categories,.home-notices,.home-recent,.category-shortcut,.feature-tile,.popular-book,.book-card,.section,.panel,.stat,.stat-card,.card){background-color:var(--forest-panel)!important;background-image:none!important;color:var(--forest-text)!important;border-color:var(--forest-line)!important}
+body.dark .category-shortcut,body.dark .category-shortcut:hover{background:linear-gradient(145deg,#2b4333,#24392c)!important;border:1px solid #4b6950!important;color:#eff7ed!important;box-shadow:0 5px 15px #0003!important}
+body.dark .category-shortcut>span,body.dark .category-shortcut.mint>span,body.dark .category-shortcut.amber>span,body.dark .category-shortcut.violet>span,body.dark .category-shortcut.rose>span,body.dark .category-shortcut.sky>span{background:#3b5942!important;color:#d9efda!important}
+body.dark .category-shortcut strong,body.dark .category-shortcut small,body.dark .feature-text strong,body.dark .feature-text small{color:#eaf3e8!important}
+body.dark .home-card-head,body.dark .home-card-head h3,body.dark .home-card-head p,body.dark .home-card-head button,body.dark .home-card-more{background:transparent!important;color:#edf5eb!important}
+body.dark .home-card-head p,body.dark .notice-list time,body.dark .home-recent-foot,body.dark .home-notice-foot{color:#c0d0bf!important}
+body.dark .notice-list,body.dark .notice-list>div{background:transparent!important;color:#e1eee0!important;border-color:#425b47!important}
+body.dark .notice-list>div span,body.dark .notice-list>div time{color:#dceadc!important}
+body.dark .notice-list a,body.dark .home-card a,body.dark .home-recent a,body.dark .home-card-head a{color:#a9d3ad!important}
+body.dark .home-notice-foot,body.dark .home-recent-foot{background:#293e30!important;border-color:#45604a!important}
+body.dark .home-card-more{background:#344e3a!important;border:1px solid #4b6950!important;color:#dceadc!important}
+body.dark :is(.reader-email,.reader-name,.reader-info,.borrower-name,.borrower-info,.account-text small,.muted,.subtle-count,.toolbar-note){color:#c0d0bf!important}
+body.dark :is(.reader-email,.reader-name,.borrower-name) strong,body.dark :is(.reader-email,.reader-name,.borrower-name) a{color:#edf5eb!important}
+body.dark table,body.dark thead,body.dark tbody,body.dark tr,body.dark td,body.dark th{color:#eaf3e8!important;border-color:#425b47!important}
+body.dark th{background:#2b4433!important}body.dark td,body.dark tbody tr{background:#203329!important}body.dark tbody tr:nth-child(even) td{background:#25392c!important}body.dark tbody tr:hover td{background:#304a36!important}
+body.dark .category-pill,body.dark .reader-type,body.dark .tag,body.dark .badge{background:#36533d!important;color:#e4f1e2!important;border-color:#527357!important}
+body.dark .template-banner{background:#1d3827!important;border:1px solid #3e5b43!important}body.dark .template-banner img{filter:hue-rotate(48deg) saturate(.72) brightness(.72)!important}
+body.dark .catalogue-spotlight,body.dark .catalogue-search-hero{background:linear-gradient(115deg,#263e2d 0%,#20382a 58%,#2d4934 100%)!important;border-color:#49664d!important}
+body.dark .catalogue-copy h2,body.dark .catalogue-copy p,body.dark .catalogue-eyebrow,body.dark .catalogue-kicker,body.dark .catalogue-note,body.dark .catalogue-search-note,body.dark .catalogue-results-head,body.dark .catalogue-results-head strong,body.dark .catalogue-results-head small{color:#edf5eb!important}
+body.dark .reader-searchbar,body.dark .home-search{background:#17291e!important;border-color:#4c6951!important}body.dark .reader-searchbar input,body.dark .home-search input{color:#f0f6ee!important;background:transparent!important}body.dark .reader-searchbar input::placeholder,body.dark .home-search input::placeholder{color:#b2c5b1!important}
+body.dark .reader-hot-tags button,body.dark .hot-searches button{background:#304936!important;color:#e5f1e3!important;border-color:#4c6a51!important}body.dark .reader-hot-tags strong,body.dark .hot-searches strong{color:#edf5eb!important}
+body.dark :is(input,textarea,select,.search,.filter-input,.filter-select,.search-global){background:#192b20!important;color:#edf5eb!important;border-color:#4a654e!important}body.dark :is(input,textarea,select)::placeholder{color:#b4c6b3!important;opacity:1}body.dark select option{background:#203329!important;color:#edf5eb!important}body.dark :is(label,.control,.field-label){color:#dceadc!important}body.dark hr{border-color:#425b47!important}
+/* Theme toggle is moved into the topbar/account flow; no fixed overlay. */
+.theme-toggle{position:static!important;inset:auto!important;z-index:2!important;flex:0 0 auto!important;margin:0 0 0 4px!important;white-space:nowrap!important;transform:none}
+.theme-toggle:hover{transform:translateY(-1px)!important}.top-right{display:flex;align-items:center;gap:10px;min-width:0;flex-wrap:nowrap}.top-right .theme-toggle,.account .theme-toggle{height:38px;min-height:38px}.account{display:flex;align-items:center;gap:10px;flex-wrap:nowrap}
+@media(max-width:900px){.top-right{gap:7px}.theme-toggle{padding:0 10px!important}}
+@media(max-width:760px){.theme-toggle .theme-label{display:none!important}.theme-toggle{width:38px;min-width:38px;padding:0!important}.top-right{overflow-x:auto;scrollbar-width:none}.top-right::-webkit-scrollbar{display:none}}
+@media(max-width:560px){.account{gap:5px}.account .theme-toggle{width:34px;min-width:34px;height:34px;min-height:34px}}

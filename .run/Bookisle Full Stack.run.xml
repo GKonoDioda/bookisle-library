@@ -1,0 +1,7 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="Bookisle Full Stack" type="CompoundRunConfigurationType">
+    <toRun name="Bookisle Backend" type="Application" />
+    <toRun name="Bookisle Frontend" type="js.build_tools.npm" />
+    <method v="2" />
+  </configuration>
+</component>
